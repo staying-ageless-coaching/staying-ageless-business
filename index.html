@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Staying Ageless Coaching | Your Personal Holistic Wellness Coach</title>
+<meta name="description" content="Staying Ageless Coaching: hormonal health and holistic wellness coaching with Esosa Osazuwa, MS, CNS, BCC, LDN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lav:#FAEAF4; --cream:#FBF7FB; --green:#1F5B4F; --green-dark:#174840; --gold:#FEBD5A;
+  --purple:#066F70; --purple-dark:#044F50; --ink:#1E2B2B; --muted:#5D6C6C; --line:#E4D8E8; --white:#fff;
+  --display:'Bebas Neue',Impact,sans-serif; --body:'Lato',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);line-height:1.65;font-size:1.04rem}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--purple)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.012em;margin:0}
+h1{font-size:clamp(2.8rem,6.4vw,4.8rem);line-height:1.02;color:var(--green)}
+h2{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.05;color:var(--purple);margin-bottom:16px}
+h3{font-size:1.6rem;line-height:1.1;color:var(--green);margin-bottom:8px}
+p{margin:0 0 14px}
+.center{text-align:center}
+.btn{display:inline-block;background:var(--purple);color:#fff;text-decoration:none;font-family:var(--body);font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:16px 30px;border-radius:999px;font-size:.95rem;border:0;cursor:pointer}
+.btn:hover{background:var(--purple-dark)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#ffc75e}
+.btn-sm{padding:11px 22px;font-size:.85rem}
+.eyebrow{font-weight:700;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--purple);margin-bottom:10px}
+
+/* header */
+.top{background:var(--lav);padding:18px 0 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.wordmark{font-family:var(--display);font-size:2.3rem;line-height:1;color:var(--green);text-decoration:none;letter-spacing:.02em}
+.wordmark em{font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:1.6rem;text-transform:none}
+.tag{font-size:.95rem;color:var(--ink);margin:2px 0 0}
+.top nav{width:100%;border-top:1px solid var(--line);margin-top:14px;padding:12px 0;text-align:center}
+.top nav a{color:#066F70;text-decoration:none;font-weight:400;font-size:.9rem;letter-spacing:.06em;margin:0 16px;text-transform:uppercase}
+.top nav a:hover{color:var(--purple)}
+
+/* hero */
+.hero{background:var(--green);color:#fff;padding:0}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.hero-copy{padding:70px 40px 70px 0;display:flex;flex-direction:column;justify-content:center}
+.hero-copy h1{color:var(--gold)}
+.hero-copy p{font-size:1.15rem;max-width:30em;color:#FFE7A6}
+.hero-photo{background:var(--purple);min-height:460px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:24px;font-family:var(--display);font-size:1.6rem;letter-spacing:.04em}
+
+/* start band */
+.start{background:var(--green);color:#fff;padding:70px 0;text-align:center}
+.start h2{color:var(--gold)}
+.start .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;align-items:center;margin-top:30px;text-align:left}
+.start .row p{margin:0}
+.start .center-col{text-align:center}
+.badge-slot{border:2px dashed rgba(255,255,255,.4);border-radius:14px;padding:26px;min-height:150px;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:#D8E6E1}
+
+/* intro */
+.intro{padding:80px 0 60px;background:var(--cream)}
+.intro .wrap{max-width:900px;text-align:center}
+.intro p{font-size:1.25rem;line-height:1.7;margin-bottom:22px}
+.intro .intro-lead strong{color:var(--green)}
+.intro .btn{margin-top:14px}
+
+/* programs */
+.programs{background:var(--lav);padding:80px 0}
+.programs h2{text-align:center;color:var(--purple);font-size:clamp(2.2rem,4.8vw,3.6rem)}
+.goal{background:var(--white);border-radius:18px;padding:40px;margin-top:40px;border:1px solid var(--line)}
+.goal h3{font-size:2rem;color:var(--green);margin-bottom:24px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plan{text-align:center}
+.plan .photo-slot{margin-bottom:14px}
+.photo-slot{background:#E6D9EA;border-radius:14px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;color:var(--purple);text-align:center;padding:18px;font-family:var(--display);font-size:1.3rem;letter-spacing:.04em}
+.plan h4{font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--green);margin:0 0 4px;letter-spacing:.02em}
+.price{font-weight:700;color:var(--purple);margin-bottom:10px}
+.plan p.desc{color:var(--muted);font-size:.98rem}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+
+/* about */
+.about{background:var(--cream);padding:90px 0}
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.round{width:100%;max-width:380px;aspect-ratio:1/1;border-radius:50%;background:#E6D9EA;display:flex;align-items:center;justify-content:center;color:var(--purple);font-family:var(--display);font-size:1.4rem;text-align:center;padding:24px;margin:0 auto}
+.about h2{margin-bottom:6px}
+.about .creds{font-family:var(--display);font-size:1.4rem;color:var(--green);letter-spacing:.02em;margin:0 0 18px}
+
+/* glow up */
+.glow{background:var(--white);padding:90px 0}
+.glow .center h2{margin-bottom:10px}
+.glow .lead{max-width:760px;margin:0 auto 36px;text-align:center;font-size:1.08rem}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vid{background:var(--green);color:#fff;border-radius:14px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:14px;font-family:var(--display);font-size:1.3rem;text-align:center}
+.vid a{color:var(--gold);text-decoration:none;font-weight:700;font-family:var(--body);font-size:.9rem}
+.stories{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:44px}
+.story{background:var(--green);color:#fff;border-radius:16px;padding:34px 30px;text-align:center}
+.story h4{font-family:var(--display);font-weight:400;font-size:1.9rem;color:var(--gold);margin:0 0 4px;letter-spacing:.03em}
+.story .script{font-family:Georgia,serif;font-style:italic;color:var(--gold);margin-bottom:18px}
+.story p{font-size:.98rem;line-height:1.7;margin:0 0 14px;text-transform:uppercase;letter-spacing:.06em}
+.story .who{font-size:.85rem;letter-spacing:.14em;color:#CFE3DC;margin:0}
+
+/* follow */
+.follow{background:var(--lav);padding:80px 0}
+.follow h2{text-align:center}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.grid6 .photo-slot{aspect-ratio:1/1}
+.follow .center{margin-top:30px}
+
+/* contact */
+.contact{background:var(--green);color:#fff;padding:90px 0}
+.contact .wrap{max-width:620px}
+.contact h2{color:var(--gold);text-align:center}
+.contact form{background:#fff;color:var(--ink);border-radius:16px;padding:36px}
+.contact label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+.contact input[type=text],.contact input[type=tel],.contact input[type=email]{width:100%;padding:13px 14px;border:1px solid #BFCBC7;border-radius:10px;font:inherit;margin-bottom:14px}
+.contact .check{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;margin-bottom:12px;color:#334}
+.contact .check input{margin-top:4px}
+.contact .submit{width:100%;background:var(--green);color:#fff;border:0;border-radius:10px;padding:16px;font:inherit;font-weight:700;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;margin-top:10px}
+.contact .legal{text-align:center;font-size:.86rem;margin-top:14px}
+.contact .legal a{color:#fff}
+
+/* footer */
+footer{background:var(--purple);color:#EDE4F3;padding:50px 0 60px;font-size:.88rem}
+footer .wrap{text-align:center}
+footer a{color:var(--gold)}
+footer .disc{font-size:.78rem;line-height:1.7;opacity:.9;max-width:900px;margin:0 auto 18px;text-align:left}
+footer p{margin-bottom:8px}
+
+@media(max-width:900px){
+  .hero .wrap,.about .wrap,.pair,.start .row{grid-template-columns:1fr}
+  .hero-copy{padding:50px 0 30px}
+  .trio,.videos,.grid6{grid-template-columns:1fr 1fr}
+  .stories{grid-template-columns:1fr}
+  .top nav a{margin:0 10px}
+}
+@media(max-width:600px){
+  .trio,.videos,.grid6{grid-template-columns:1fr}
+  .goal{padding:26px}
+  .top nav a{display:inline-block;margin:6px 8px}
+}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.vid-thumb{position:relative;display:block;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#000}
+.vid-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vid-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(0,0,0,.55)}
+.vid-play::after{content:"";position:absolute;left:24px;top:18px;border-left:16px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
+@media(max-width:600px){.vgrid{grid-template-columns:1fr 1fr}}
+
+.press-band{background:#14CEC7;padding:12px 0 14px;position:relative;z-index:2;margin-top:-40px;box-shadow:0 -10px 24px rgba(0,0,0,.12)}
+.press-band h2{font-size:1.5rem;margin:0 0 8px}
+.press-band .press-set img{height:44px;width:160px;object-fit:contain;margin-right:56px}
+.press-band h2{color:#066F70;text-align:center}
+.press-window{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
+.press-track{display:flex;width:max-content;animation:press-scroll 180s linear infinite}
+.press-set{display:flex;flex:0 0 auto}
+.press-set img{height:44px;width:160px;object-fit:contain;max-width:none;flex:0 0 auto;margin-right:72px}
+.press-band:hover .press-track{animation-play-state:paused}
+@keyframes press-scroll{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@media(max-width:640px){.press-set img{height:34px;margin-right:50px}}
+@media (prefers-reduced-motion:reduce){.press-track{animation:none;width:auto}.press-set[aria-hidden="true"]{display:none}.press-window{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+
+.pay-badges{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.pay-badge{background:#fff;color:#066F70;border-radius:12px;padding:14px 12px;cursor:pointer;text-align:center;font-weight:700;list-style:none;border:2px solid #14CEC7}
+.pay-badge::-webkit-details-marker{display:none}
+.pay-badge .big{display:block;font-family:var(--display);font-size:1.7rem;letter-spacing:.03em;line-height:1}
+.pay-badge .small{display:block;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-top:6px;color:var(--ink)}
+.pay-badge .tap{display:block;font-size:.72rem;color:#066F70;margin-top:6px;text-decoration:underline}
+.pay-panel{grid-column:1 / -1;background:#fff;color:var(--ink);border-radius:12px;padding:16px 18px;font-size:.92rem;line-height:1.55;text-align:left}
+.pay-panel a{color:#066F70;font-weight:700}
+.script-word{font-family:"Lemon Tuesday",cursive;font-weight:400;letter-spacing:0;text-transform:none;font-size:1.15em;color:var(--gold)}
+@media(max-width:600px){.intro p{font-size:1.1rem}}
+
+.ageless-glitter{display:inline-block;height:1.15em;width:auto;vertical-align:-0.14em;
+  animation:ageless-sparkle 3.2s ease-in-out infinite}
+@keyframes ageless-sparkle{0%,100%{filter:brightness(1) drop-shadow(0 0 0 rgba(255,220,120,0))}50%{filter:brightness(1.25) drop-shadow(0 0 6px rgba(255,220,120,.9))}}
+@media (prefers-reduced-motion:reduce){.ageless-glitter{animation:none}}
+
+.stories-track{display:flex;width:max-content;will-change:transform}
+.stories-left{animation:stories-scroll-left 66s linear infinite}
+.stories-right{animation:stories-scroll-right 66s linear infinite}
+.stories-set{display:flex;align-items:center;gap:22px;padding-right:22px}
+.stories-set a.story-link{display:block;flex:0 0 auto;border-radius:14px;line-height:0}
+.stories-set img{width:400px;height:auto;display:block;flex:0 0 auto;border-radius:14px;box-shadow:0 8px 22px rgba(14,71,28,.14)}
+.stories:hover .stories-track{animation-play-state:paused}
+@keyframes stories-scroll-left{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes stories-scroll-right{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+@media (max-width:640px){.stories-set img{width:280px}.stories-set{gap:14px;padding-right:14px}}
+@media (prefers-reduced-motion:reduce){.stories-left,.stories-right{animation:none}.stories{overflow-x:auto}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="top">
+  <div class="wrap">
+    <a href="#top"><img src="img/logo.png" alt="Staying Ageless Coaching: Your Personal Holistic Wellness Coach" style="height:86px;width:auto"></a>
+  </div>
+  <div class="wrap">
+    <nav>
+      <a href="#top">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="#programs">Programs</a>
+      <a href="#stories">Glow-Up Stories</a>
+      <a href="#follow">Follow</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+            <h1>Your <img class="ageless-glitter" src="data:image/png;base64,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" alt="Ageless"> Journey Starts Here!</h1>
+      <p>Sis, we help you reverse symptoms of fibroids, endometriosis, and PCOS with simple diet, supplement, and lifestyle changes so you can live your best, healthiest life.</p>
+      <div><a class="btn btn-gold" href="https://healing-journey.stayingagelesscoaching.com/">YASSS! I'm Ready!</a></div>
+    </div>
+    <div class="hero-photo" style="padding:0;background:none"><img src="img/hero-cherry-blossom.jpg" alt="Esosa smiling in a cherry blossom setting, holding a bag of fresh produce" style="width:100%;height:100%;object-fit:cover"></div>
+  </div>
+</section>
+
+<!-- FEATURED IN -->
+<section class="press-band">
+  <div class="wrap"><h2>Featured In</h2></div>
+  <div class="press-window">
+    <div class="press-track">
+      <div class="press-set logo-set"><img src="img/logo-cbs.png" alt="CBS"><img src="img/logo-elle.png" alt="ELLE"><img src="img/logo-forbes.png" alt="Forbes"><img src="img/logo-glamour.png" alt="Glamour"><img src="img/logo-los-angeles-times.png" alt="Los Angeles Times"><img src="img/logo-mindbodygreen.png" alt="mindbodygreen"><img src="img/logo-vogue.png" alt="Vogue"><img src="img/logo-thrive-global.png" alt="Thrive Global"><img src="img/logo-new-york-weekly.png" alt="New York Weekly"><img src="img/logo-authority-magazine.png" alt="Authority Magazine"><img src="img/logo-cbs.png" alt="CBS"><img src="img/logo-elle.png" alt="ELLE"><img src="img/logo-forbes.png" alt="Forbes"><img src="img/logo-glamour.png" alt="Glamour"><img src="img/logo-los-angeles-times.png" alt="Los Angeles Times"><img src="img/logo-mindbodygreen.png" alt="mindbodygreen"><img src="img/logo-vogue.png" alt="Vogue"></div>
+      <div class="press-set logo-set" aria-hidden="true"><img src="img/logo-cbs.png" alt=""><img src="img/logo-elle.png" alt=""><img src="img/logo-forbes.png" alt=""><img src="img/logo-glamour.png" alt=""><img src="img/logo-los-angeles-times.png" alt=""><img src="img/logo-mindbodygreen.png" alt=""><img src="img/logo-vogue.png" alt=""><img src="img/logo-thrive-global.png" alt=""><img src="img/logo-new-york-weekly.png" alt=""><img src="img/logo-authority-magazine.png" alt=""><img src="img/logo-cbs.png" alt=""><img src="img/logo-elle.png" alt=""><img src="img/logo-forbes.png" alt=""><img src="img/logo-glamour.png" alt=""><img src="img/logo-los-angeles-times.png" alt=""><img src="img/logo-mindbodygreen.png" alt=""><img src="img/logo-vogue.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVE YOU -->
+<section style="background:var(--cream);padding:44px 0;text-align:center">
+  <div class="wrap">
+    <h2 style="margin-bottom:18px">How can we best serve you?</h2>
+    <a class="btn" href="https://tally.so/r/EkerBN" target="_blank" rel="noopener">Tell us how we can help</a>
+  </div>
+</section>
+
+<!-- START BAND -->
+<section class="start" style="padding:36px 0">
+  <div class="wrap" style="text-align:center">
+    <p style="font-size:1.4rem;line-height:1.35;margin:0 0 8px;color:#FFFFFF"><strong>Special financing options available.</strong></p>
+    <p style="font-size:1.25rem;line-height:1.4;font-weight:700;margin:0 0 4px;color:#FFFFFF">See if you pre-qualify, apply, and pay.</p>
+    <div class="pay-badges" style="max-width:760px;margin:18px auto 0;grid-template-columns:repeat(4,1fr)">
+      <details class="pay-badge">
+            <summary>
+              <span class="big">CareCredit</span>
+              <span class="small">Financing</span>
+              <span class="tap">Tap to learn more</span>
+            </summary>
+            <div class="pay-panel">Use CareCredit to pay over time for your program. Apply at <a href="https://www.carecredit.com/go/773RBN/" target="_blank" rel="noopener">carecredit.com</a>, then choose a payment plan at checkout.</div>
+          </details>
+          <details class="pay-badge">
+            <summary>
+              <span class="big">HSA | FSA</span>
+              <span class="small">Accepted</span>
+              <span class="tap">Tap to learn more</span>
+            </summary>
+            <div class="pay-panel">You can use funds from a Health Savings Account (HSA) or Flexible Spending Account (FSA) to pay for your program. Check with your plan administrator to confirm eligibility. <a href="https://checkout.square.site/merchant/WD955TXPPDBX3/checkout/VVEMNZPCVDCHJO5F6IW5KG6B" target="_blank" rel="noopener">Pay with HSA or FSA</a></div>
+          </details>
+          <details class="pay-badge">
+            <summary>
+              <span class="big">Afterpay</span>
+              <span class="small">Pay in installments</span>
+              <a class="tap" href="#contact">Ask us about this</a>
+            </summary>
+            <div class="pay-panel">Choose Afterpay at checkout to split your payment into installments. Approval is decided by Afterpay.</div>
+          </details>
+          <details class="pay-badge">
+            <summary>
+              <span class="big">Klarna</span>
+              <span class="small">Pay later</span>
+              <a class="tap" href="#contact">Ask us about this</a>
+            </summary>
+            <div class="pay-panel">Choose Klarna at checkout to pay later or in installments. Approval is decided by Klarna.</div>
+          </details>
+    </div>
+    
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="wrap">
+    <p class="intro-lead">For so many women, healthcare feels like a <strong>revolving door</strong> - often rushed, impersonal, detached, and doesn't address the root cause of chronic conditions and hormone issues.</p>
+    <p class="intro-lead">But what if your healthcare experience felt <em><strong>as supportive as talking to your best friend</strong></em>?<br>A safe place where you're heard, uplifted, and empowered to reclaim your health naturally.</p>
+    <p class="intro-lead">What if you could trade medications and invasive treatments for <strong>a proven approach</strong> that uses personalized diet, supplements, and meaningful lifestyle changes to completely transform your health?</p>
+    <p class="intro-lead">This is exactly what we help our clients achieve, everyday.<br><strong>Ready to feel at home in your body?</strong></p>
+    <p class="intro-lead"><strong>Let's make it happen!</strong></p>
+    <a class="btn" href="https://healing-journey.stayingagelesscoaching.com/on-demand">Join our Womb Wellness Workshop</a>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="wrap">
+    <h2>Choose your path to hormone balance:</h2>
+    <div class="trio" style="margin-top:40px">
+      <div class="plan goal" style="margin-top:0">
+        <img src="img/logo-hormone-balancing-academy.jpg" alt="Hormone Balancing Academy logo" style="width:100%;max-width:220px;height:auto;margin:0 auto 14px">
+        <h4>Hormone Balancing Academy</h4>
+        <p class="desc">In our signature program designed to help you reverse symptoms of fibroids, PCOS, endometriosis, adenomyosis, PMDD, PMS and more,  we work work with you one on one to help you transform your lifestyle to reset your hormones, reclaim your energy and vitality so you can live your best life, and educate and empower you so that you know the root cause of your condition.</p>
+        <p class="price">$1997 or 6 payments of $365</p>
+        <a class="btn btn-sm" href="https://stayingageless.samcart.com/products/hormone-balancing-academy2023" target="_blank" rel="noopener">Learn more</a>
+      </div>
+      <div class="plan goal" style="margin-top:0">
+        <img src="img/logo-womb-wellness-tribe.jpg" alt="The Womb Wellness Tribe logo" style="width:100%;max-width:260px;height:auto;margin:0 auto 14px;display:block">
+        <h4>The Womb Wellness Tribe</h4>
+        <p class="desc">The Womb Wellness Tribe Program is a six month experience designed for women ready to take charge of their reproductive health with expert-backed strategies and a supportive community. With personalized recommendations designed to address your womb issues and connection with a tribe of like-minded women, you’ll gain the confidence and knowledge to balance your hormones, restore your vitality, and thrive!</p>
+        <p class="price">$749 or $149 per month for 6 months</p>
+        <a class="btn btn-sm" href="https://www.askumi.com/programs/womb-wellness" target="_blank" rel="noopener">Learn more</a>
+      </div>
+      <div class="plan goal" style="margin-top:0">
+        <img src="img/logo-womb-wellness-tribe-community.jpg" alt="Womb Wellness Tribe Community logo" style="width:100%;max-width:260px;height:auto;margin:0 auto 14px;display:block">
+        <h4>Womb Wellness Tribe Community</h4>
+        <p class="desc">Tired of feeling alone with fibroids, PCOS or endometriosis? Join a community built on sisterhood with curated womb wellness education &amp; support.</p>
+        <p class="price">$19.99 per month</p>
+        <a class="btn btn-sm" href="https://www.skool.com/wombwellness/about" target="_blank" rel="noopener">Join the community</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOW UP STORIES -->
+<section class="glow" id="stories">
+  <div class="wrap">
+    <div class="center">
+      <h2>Glow-Up Stories!</h2>
+    </div>
+    <p class="lead">These are just a few of the Glow-up Stories from our amazing clients.</p>
+    <p class="lead" style="font-weight:700;font-size:1.5rem;line-height:1.5;color:#066F70;background:#FAEAF4;border-radius:14px;padding:18px 26px;max-width:820px;box-shadow:0 4px 14px rgba(0,0,0,.08)">83% of the clients that have worked with us have achieved measurable health outcomes, reversal of symptoms, and a boost in overall vitality.</p>
+
+    </div>
+  <div class="wrap" style="max-width:1220px">
+  <div class="vgrid">
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=7dassK0Xh4Q" target="_blank" rel="noopener" aria-label="Play the video"><img src="https://i.ytimg.com/vi/7dassK0Xh4Q/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=n7PhTt89Mxc" target="_blank" rel="noopener" aria-label="Play Chanelle's story"><img src="https://i.ytimg.com/vi/n7PhTt89Mxc/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=QgkoguiIDWg" target="_blank" rel="noopener" aria-label="Play the video"><img src="https://i.ytimg.com/vi/QgkoguiIDWg/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=P9jJwx79Hik" target="_blank" rel="noopener" aria-label="Play the video"><img src="https://i.ytimg.com/vi/P9jJwx79Hik/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=-HctmY6WJQs" target="_blank" rel="noopener" aria-label="Play the video"><img src="https://i.ytimg.com/vi/-HctmY6WJQs/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=--esgsmV8oo" target="_blank" rel="noopener" aria-label="Play the video"><img src="https://i.ytimg.com/vi/--esgsmV8oo/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=eqfSPrB0FMk" target="_blank" rel="noopener" aria-label="Play Mica's story"><img src="https://i.ytimg.com/vi/eqfSPrB0FMk/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=kjmVU8_tHxc" target="_blank" rel="noopener" aria-label="Play Fabiola's story"><img src="https://i.ytimg.com/vi/kjmVU8_tHxc/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=oDo3cY_VR1g" target="_blank" rel="noopener" aria-label="Play Kim's story"><img src="https://i.ytimg.com/vi/oDo3cY_VR1g/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=s2K-1pqT8H0" target="_blank" rel="noopener" aria-label="Play Jasmine's story"><img src="https://i.ytimg.com/vi/s2K-1pqT8H0/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=l9bjinbLLf8" target="_blank" rel="noopener" aria-label="Play Ivana's story"><img src="https://i.ytimg.com/vi/l9bjinbLLf8/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=p6pWi2VpoWQ" target="_blank" rel="noopener" aria-label="Play Jeva's story"><img src="https://i.ytimg.com/vi/p6pWi2VpoWQ/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=2ioToECOj6w" target="_blank" rel="noopener" aria-label="Play Courtney's story"><img src="https://i.ytimg.com/vi/2ioToECOj6w/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=zYGBjkgStFg" target="_blank" rel="noopener" aria-label="Play Genise's story"><img src="https://i.ytimg.com/vi/zYGBjkgStFg/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+<a class="vid-thumb" href="https://www.youtube.com/watch?v=e33N-ttBxAw" target="_blank" rel="noopener" aria-label="Play Simone's story"><img src="https://i.ytimg.com/vi/e33N-ttBxAw/hqdefault.jpg" alt="" loading="lazy"><span class="vid-play" aria-hidden="true"></span></a>
+</div>
+  </div>
+
+    <div class="glow-carousel" style="margin:30px 0 36px"><div class="stories" style="overflow:hidden;margin-bottom:20px">
+      <div class="stories-track stories-left">
+        <div class="stories-set">
+          <img src="img/glowup-richelyn-m-quote.jpg" alt="Richelyn M., all of the information presented in this course had a positive impact on me" loading="lazy" width="720" height="720">
+          <img src="img/glowup-laurie-a.jpg" alt="Laurie A., self-care routine in place, lost 10 lbs" loading="lazy" width="720" height="720">
+          <img src="img/glowup-ardania-j.jpg" alt="Ardania J., a shift in my mindset while taking the Staying Ageless course" loading="lazy" width="720" height="720">
+          <img src="img/glowup-eloise-h.jpg" alt="Eloise H., the perfect jumpstart to my health and wellness journey" loading="lazy" width="720" height="720">
+          <img src="img/glowup-richelyn-m-star.jpg" alt="Richelyn M., all of the information presented in this course" loading="lazy" width="720" height="720">
+          <img src="img/glowup-angela-f.jpg" alt="Angela F., I have told everyone I know about how wonderful this course is" loading="lazy" width="720" height="720">
+        </div>
+        <div class="stories-set" aria-hidden="true">
+          <img src="img/glowup-richelyn-m-quote.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-laurie-a.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-ardania-j.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-eloise-h.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-richelyn-m-star.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-angela-f.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+        </div>
+      </div>
+  </div>
+  <div class="stories" style="overflow:hidden">
+      <div class="stories-track stories-right">
+        <div class="stories-set">
+          <img src="img/glowup-kanika-t.jpg" alt="Kanika T., I feel a lot better with my new rituals" loading="lazy" width="720" height="720">
+          <img src="img/glowup-rachael-s.jpg" alt="Rachael S., I have noticed a glow in my skin" loading="lazy" width="720" height="720">
+          <img src="img/glowup-yvonne-a.jpg" alt="Yvonne A., while taking this course, I left my highly stressful job" loading="lazy" width="720" height="720">
+          <img src="img/glowup-jet-t.jpg" alt="Jet T., my skin is clear and less itchy" loading="lazy" width="720" height="720">
+          <img src="img/glowup-tiffany-l.jpg" alt="Tiffany L., I would rate the Staying Ageless 30+ class at a 10" loading="lazy" width="720" height="720">
+        </div>
+        <div class="stories-set" aria-hidden="true">
+          <img src="img/glowup-kanika-t.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-rachael-s.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-yvonne-a.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-jet-t.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+          <img src="img/glowup-tiffany-l.jpg" alt="" aria-hidden="true" loading="lazy" width="720" height="720">
+        </div>
+      </div>
+  </div></div>
+  </section>
+
+<!-- FOLLOW -->
+<section class="follow" id="follow">
+  <div class="wrap">
+    <h2>Follow us online</h2>
+    <div class="pair" style="margin-top:34px">
+      <div class="plan" style="background:#fff;border-radius:18px;padding:22px;border:1px solid var(--line)">
+        <div style="position:relative;width:100%;max-width:340px;aspect-ratio:9/16;margin:0 auto;border-radius:14px;overflow:hidden;background:#000">
+          <iframe src="https://www.instagram.com/reel/DKxDffJx1Zs/embed/" title="Staying Ageless on Instagram" loading="lazy" allowfullscreen scrolling="no" allowtransparency="true" style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>
+        </div>
+        <h4 style="margin-top:14px">Instagram</h4>
+        <p class="desc">Follow along for daily wellness inspiration.</p>
+        <a class="btn btn-sm" href="https://www.instagram.com/reel/DKxDffJx1Zs/" target="_blank" rel="noopener">Follow on Instagram</a>
+      </div>
+      <div class="plan" style="background:#fff;border-radius:18px;padding:22px;border:1px solid var(--line)">
+        <div style="position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden">
+          <button class="vid-thumb yt-facade" type="button" data-yt="fTxQprJUWSw" aria-label="Play the YouTube video" style="position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000">
+            <img src="https://i.ytimg.com/vi/fTxQprJUWSw/hqdefault.jpg" alt="" style="width:100%;height:100%;object-fit:cover">
+            <span class="vid-play" aria-hidden="true"></span>
+          </button>
+        </div>
+        <h4 style="margin-top:14px">YouTube</h4>
+        <p class="desc">Watch Glow-Up Stories and education videos.</p>
+        <a class="btn btn-sm" href="https://www.youtube.com/@StayingAgeless" target="_blank" rel="noopener">Follow on YouTube</a>
+        <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+        <img src="img/staying-ageless-podcast.jpg" alt="Staying Ageless podcast artwork" style="width:100%;max-width:240px;height:auto;border-radius:14px;margin:0 auto 14px">
+        <h4>Staying Ageless Podcast</h4>
+        <p class="desc">Hear conversations on hormones, healing, and living your best healthiest life.</p>
+        <a class="btn btn-sm" href="https://www.stayingagelessshow.com/" target="_blank" rel="noopener">Listen to our podcast</a>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Have questions? Send me a message.</h2>
+    <div style="background:#fff;border-radius:16px;overflow:hidden">
+      <iframe src="https://my.stayingagelesscoaching.com/widget/form/xj9QGFG7595w9elQZZke" style="width:100%;height:900px;border:0;display:block" id="inline-xj9QGFG7595w9elQZZke" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Contact Form" data-height="900" data-layout-iframe-id="inline-xj9QGFG7595w9elQZZke" data-form-id="xj9QGFG7595w9elQZZke" title="Contact Form"></iframe>
+    </div>
+    <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+    <p class="legal"><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+  </div>
+</section>
+
+</main>
+
+<!-- SUPPORT -->
+<section class="glow" style="background:#14CEC7;padding:34px 0">
+  <div class="wrap" style="grid-template-columns:1fr 1fr;display:grid;gap:50px">
+    <div style="text-align:center">
+      <h3 style="color:#066F70;font-size:1.3rem;margin-bottom:6px">We've Recieved Support From:</h3>
+      <img src="img/logo-digital-undivided.png" alt="Digital Undivided" style="display:block;margin:0 auto;height:40px;width:auto;max-width:220px;object-fit:contain">
+    </div>
+    <div style="text-align:center">
+      <h3 style="color:#066F70;font-size:1.3rem;margin-bottom:6px">We Send 5% of Profits To:</h3>
+      <img src="img/logo-star-of-hope.png" alt="Star of Hope" style="display:block;margin:0 auto;height:40px;width:auto;max-width:220px;object-fit:contain">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Staying Ageless Coaching</strong></p>
+    <p><strong>Contact</strong></p>
+    <p><a href="mailto:media@therawgirl.com">media@therawgirl.com</a></p>
+    <p><a href="mailto:support@therawgirl.com">support@therawgirl.com</a></p>
+    <p class="disc">Esosa and the women featured on this website have achieved results that are not typical and are not guaranteed. Esosa is a Certified Nutrition Specialist and a Board Certified Coach. She is not your physician and no coaching relationship creates one. Nothing on this website is medical advice, diagnosis, or treatment, and nothing here replaces care from your own physician or licensed healthcare provider. Always speak with your doctor before you change your diet, your supplements, or your medication. Specific stories and experiences are shared for informational purposes only.</p>
+    <p>&copy; 2026 Staying Ageless Coaching. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.yt-facade').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+btn.dataset.yt+'?autoplay=1';
+    f.title='Staying Ageless on YouTube';
+    f.allow='autoplay; encrypted-media; picture-in-picture';
+    f.allowFullscreen=true;
+    f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';
+    btn.parentNode.replaceChild(f,btn);
+  });
+});
+</script>
+</body>
+</html>

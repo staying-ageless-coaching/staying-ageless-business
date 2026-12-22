@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Us | Staying Ageless Coaching</title>
+<meta name="description" content="Staying Ageless Coaching: hormonal health and holistic wellness coaching with Esosa Osazuwa, MS, CNS, BCC, LDN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --lav:#FAEAF4; --cream:#FBF7FB; --green:#1F5B4F; --green-dark:#174840; --gold:#FEBD5A;
+  --purple:#066F70; --purple-dark:#044F50; --ink:#1E2B2B; --muted:#5D6C6C; --line:#E4D8E8; --white:#fff;
+  --display:'Bebas Neue',Impact,sans-serif; --body:'Lato',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);line-height:1.65;font-size:1.04rem}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--purple)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:400;letter-spacing:.012em;margin:0}
+h1{font-size:clamp(2.8rem,6.4vw,4.8rem);line-height:1.02;color:var(--green)}
+h2{font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.05;color:var(--purple);margin-bottom:16px}
+h3{font-size:1.6rem;line-height:1.1;color:var(--green);margin-bottom:8px}
+p{margin:0 0 14px}
+.center{text-align:center}
+.btn{display:inline-block;background:var(--purple);color:#fff;text-decoration:none;font-family:var(--body);font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:16px 30px;border-radius:999px;font-size:.95rem;border:0;cursor:pointer}
+.btn:hover{background:var(--purple-dark)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:#ffc75e}
+.btn-sm{padding:11px 22px;font-size:.85rem}
+.eyebrow{font-weight:700;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;color:var(--purple);margin-bottom:10px}
+
+/* header */
+.top{background:var(--lav);padding:18px 0 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.wordmark{font-family:var(--display);font-size:2.3rem;line-height:1;color:var(--green);text-decoration:none;letter-spacing:.02em}
+.wordmark em{font-family:Georgia,serif;font-style:italic;color:var(--gold);font-size:1.6rem;text-transform:none}
+.tag{font-size:.95rem;color:var(--ink);margin:2px 0 0}
+.top nav{width:100%;border-top:1px solid var(--line);margin-top:14px;padding:12px 0;text-align:center}
+.top nav a{color:#066F70;text-decoration:none;font-weight:400;font-size:.9rem;letter-spacing:.06em;margin:0 16px;text-transform:uppercase}
+.top nav a:hover{color:var(--purple)}
+
+/* hero */
+.hero{background:var(--green);color:#fff;padding:0}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.hero-copy{padding:70px 40px 70px 0;display:flex;flex-direction:column;justify-content:center}
+.hero-copy h1{color:var(--gold)}
+.hero-copy p{font-size:1.15rem;max-width:30em;color:#E9F2EF}
+.hero-photo{background:var(--purple);min-height:460px;display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;padding:24px;font-family:var(--display);font-size:1.6rem;letter-spacing:.04em}
+
+/* start band */
+.start{background:var(--green);color:#fff;padding:70px 0;text-align:center}
+.start h2{color:var(--gold)}
+.start .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:30px;align-items:center;margin-top:30px;text-align:left}
+.start .row p{margin:0}
+.start .center-col{text-align:center}
+.badge-slot{border:2px dashed rgba(255,255,255,.4);border-radius:14px;padding:26px;min-height:150px;display:flex;align-items:center;justify-content:center;font-size:.9rem;color:#D8E6E1}
+
+/* intro */
+.intro{padding:80px 0 60px;background:var(--cream)}
+.intro .wrap{max-width:860px;text-align:center}
+.intro p{font-size:1.14rem;margin-bottom:18px}
+.intro .btn{margin-top:14px}
+
+/* programs */
+.programs{background:var(--lav);padding:80px 0}
+.programs h2{text-align:center;color:var(--purple);font-size:clamp(2.2rem,4.8vw,3.6rem)}
+.goal{background:var(--white);border-radius:18px;padding:40px;margin-top:40px;border:1px solid var(--line)}
+.goal h3{font-size:2rem;color:var(--green);margin-bottom:24px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.plan{text-align:center}
+.plan .photo-slot{margin-bottom:14px}
+.photo-slot{background:#E6D9EA;border-radius:14px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;color:var(--purple);text-align:center;padding:18px;font-family:var(--display);font-size:1.3rem;letter-spacing:.04em}
+.plan h4{font-family:var(--display);font-weight:400;font-size:1.7rem;color:var(--green);margin:0 0 4px;letter-spacing:.02em}
+.price{font-weight:700;color:var(--purple);margin-bottom:10px}
+.plan p.desc{color:var(--muted);font-size:.98rem}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+
+/* about */
+.about{background:var(--cream);padding:90px 0}
+.about .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.round{width:100%;max-width:380px;aspect-ratio:1/1;border-radius:50%;background:#E6D9EA;display:flex;align-items:center;justify-content:center;color:var(--purple);font-family:var(--display);font-size:1.4rem;text-align:center;padding:24px;margin:0 auto}
+.about h2{margin-bottom:6px}
+.about .creds{font-family:var(--display);font-size:1.4rem;color:var(--green);letter-spacing:.02em;margin:0 0 18px}
+
+/* glow up */
+.glow{background:var(--white);padding:90px 0}
+.glow .center h2{margin-bottom:10px}
+.glow .lead{max-width:760px;margin:0 auto 36px;text-align:center;font-size:1.08rem}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vid{background:var(--green);color:#fff;border-radius:14px;aspect-ratio:16/10;display:flex;align-items:center;justify-content:center;padding:14px;font-family:var(--display);font-size:1.3rem;text-align:center}
+.vid a{color:var(--gold);text-decoration:none;font-weight:700;font-family:var(--body);font-size:.9rem}
+.stories{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:44px}
+.story{background:var(--green);color:#fff;border-radius:16px;padding:34px 30px;text-align:center}
+.story h4{font-family:var(--display);font-weight:400;font-size:1.9rem;color:var(--gold);margin:0 0 4px;letter-spacing:.03em}
+.story .script{font-family:Georgia,serif;font-style:italic;color:var(--gold);margin-bottom:18px}
+.story p{font-size:.98rem;line-height:1.7;margin:0 0 14px;text-transform:uppercase;letter-spacing:.06em}
+.story .who{font-size:.85rem;letter-spacing:.14em;color:#CFE3DC;margin:0}
+
+/* follow */
+.follow{background:var(--lav);padding:80px 0}
+.follow h2{text-align:center}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.grid6 .photo-slot{aspect-ratio:1/1}
+.follow .center{margin-top:30px}
+
+/* contact */
+.contact{background:var(--green);color:#fff;padding:90px 0}
+.contact .wrap{max-width:620px}
+.contact h2{color:var(--gold);text-align:center}
+.contact form{background:#fff;color:var(--ink);border-radius:16px;padding:36px}
+.contact label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+.contact input[type=text],.contact input[type=tel],.contact input[type=email]{width:100%;padding:13px 14px;border:1px solid #BFCBC7;border-radius:10px;font:inherit;margin-bottom:14px}
+.contact .check{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;margin-bottom:12px;color:#334}
+.contact .check input{margin-top:4px}
+.contact .submit{width:100%;background:var(--green);color:#fff;border:0;border-radius:10px;padding:16px;font:inherit;font-weight:700;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;margin-top:10px}
+.contact .legal{text-align:center;font-size:.86rem;margin-top:14px}
+.contact .legal a{color:#fff}
+
+/* footer */
+footer{background:var(--purple);color:#EDE4F3;padding:50px 0 60px;font-size:.88rem}
+footer .wrap{text-align:center}
+footer a{color:var(--gold)}
+footer .disc{font-size:.78rem;line-height:1.7;opacity:.9;max-width:900px;margin:0 auto 18px;text-align:left}
+footer p{margin-bottom:8px}
+
+@media(max-width:900px){
+  .hero .wrap,.about .wrap,.pair,.start .row{grid-template-columns:1fr}
+  .hero-copy{padding:50px 0 30px}
+  .trio,.videos,.grid6{grid-template-columns:1fr 1fr}
+  .stories{grid-template-columns:1fr}
+  .top nav a{margin:0 10px}
+}
+@media(max-width:600px){
+  .trio,.videos,.grid6{grid-template-columns:1fr}
+  .goal{padding:26px}
+  .top nav a{display:inline-block;margin:6px 8px}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="top">
+  <div class="wrap">
+    <a href="index.html"><img src="img/logo.png" alt="Staying Ageless Coaching: Your Personal Holistic Wellness Coach" style="height:86px;width:auto"></a>
+  </div>
+  <div class="wrap">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="index.html#programs">Programs</a>
+      <a href="index.html#stories">Glow-Up Stories</a>
+      <a href="index.html#follow">Follow</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ABOUT -->
+<section class="about" style="padding-top:60px">
+  <div class="wrap" style="grid-template-columns:1fr;gap:12px">
+    <h2>Who we are</h2>
+    <p style="font-size:1.25rem;line-height:1.75"><strong style="color:#066F70">Staying Ageless Coaching</strong> is a virtual holistic nutrition practice serving clients worldwide, dedicated to helping women heal and reverse chronic conditions and hormone imbalances naturally so they can live their best, healthiest lives.</p>
+    <p style="font-size:1.25rem;line-height:1.75">We offer personalized nutrition coaching and holistic wellness programs for every hormonal stage, and have helped <strong style="color:#066F70">over 500 women</strong> reverse chronic conditions and overcome hormonal imbalances like fibroids, PCOS, endometriosis, and reverse symptoms of menopause and even infertility. <strong style="color:#066F70">We are a tribe whose mission is to create a girlfriend experience in healthcare.</strong></p>
+  </div>
+</section>
+
+
+
+<!-- TEAM -->
+<section class="about" style="background:var(--lav)">
+  <div class="wrap" style="grid-template-columns:1fr">
+    <h2>Meet our team</h2>
+  </div>
+  <div class="wrap" style="grid-template-columns:.85fr 1.15fr;margin-top:30px">
+    <img src="img/team-esosa.jpg" alt="Esosa Edosomwan" style="display:block;width:100%;height:auto;max-width:420px;margin:0 auto;border:12px solid #FAEAF4;box-shadow:0 6px 18px rgba(0,0,0,.12);box-sizing:content-box">
+    <div>
+      <p class="eyebrow">CEO/Founder</p>
+      <h2 style="font-size:2.2rem">Esosa Osazuwa, MS, CNS, BCC, LDN</h2>
+      <p>Esosa also known as "The Raw Girl," is a dynamic Certified Nutrition Specialist, Board Certified Coach, and Host of Staying Ageless podcast. With over fifteen years of experience, Esosa has inspired countless individuals to live their healthiest lives. Her journey began with her own personal health crises, including battling acne and chronic fatigue, which led her to embrace holistic health practices.</p>
+      <p>Clients who have worked with Esosa in group and private coaching have: lost hundreds of pounds, healed cystic and hormonal acne, achieved hormonal balance, shrunk fibroids, had cancer downgraded, reversed nutritional deficiencies, pre-diabetes, diabetes, hypertension, resolved gut issues, reversed hair loss, and more.</p>
+      <p>Esosa is also a published author, award-winning producer, and actress, with a global perspective gained from her travels to countries like Nigeria, South Africa, Ghana, and Brazil. She's passionate about African superfoods and holistic wellness practices. Esosa is also the author of <em>Got Veg? How to Thrive on a Plant-Based Diet</em> and <em>The Acne-Free Diet</em>, both available on Amazon.</p>
+      <p>She is the founder of Staying Ageless Coaching which offers personalized nutrition coaching and wellness programs to support women throughout their hormonal life cycle. Staying Ageless Coaching also helps organizations and companies by boosting productivity and performance through wellness initiatives, education, and consultation.</p>
+      <p>Visit: <a href="https://therawgirl.com">therawgirl.com</a> for more information.</p>
+      <p>Licensed as Esosa Edosomwan</p>
+      <a class="btn btn-sm" href="https://tally.so/r/EkerBN" target="_blank" rel="noopener">Apply to be Esosa's private client</a>
+    </div>
+  </div>
+  <style>.about .team3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start;max-width:860px;margin:60px auto 0;text-align:center}.about .team3 .eyebrow{text-align:center}@media(max-width:900px){.about .team3{grid-template-columns:1fr}}</style>
+  <div class="wrap team3">
+    <div>
+      <img class="round" src="img/team-david.jpg" alt="David Cox" style="max-width:200px;margin:0 auto 18px;object-fit:cover;display:block">
+      <h3>David Cox</h3>
+      <p class="eyebrow">Social Media Strategist</p>
+      <p>David Cox is the team's Social Media Strategist, bringing five years of strategic communication experience and viral storytelling expertise. He communicates the Staying Ageless message, keeping our audience engaged.</p>
+    </div>
+    <div>
+      <img class="round" src="img/team-von.jpg" alt="Von Millard" style="max-width:200px;margin:0 auto 18px;object-fit:cover;display:block">
+      <h3>Von Millard</h3>
+      <p class="eyebrow">Booking Assistant</p>
+      <p>Von is an engineer who brings clarity, structure, and calm to his role as Executive Booking Assistant at Staying Ageless. He ensures that scheduling, client communications, and internal systems run smoothly for our practitioners. From coordinating onboarding and sending thoughtful follow-ups to managing weekly previews and tracking client sessions, Von blends precision with a warm, supportive presence, helping clients feel cared for and the team stay aligned.</p>
+    </div>
+    <div>
+      <img class="round" src="img/team-maria.jpg" alt="Maria, Community &amp; Content Coordinator" style="max-width:200px;margin:0 auto 18px;object-fit:cover;display:block">
+      <h3>Maria</h3>
+      <p class="eyebrow">Community &amp; Content Coordinator</p>
+      <p>Maria is the Community &amp; Content Coordinator at Staying Ageless who manages the Womb Wellness Tribe community and helps keep content planning and podcast coordination effortless. She also makes sure conversations stay active and people feel connected. She enjoys bringing ideas to life, keeping things on track, and making sure everything comes together behind the scenes.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Staying Ageless Coaching</strong></p>
+    <p><a href="mailto:support@stayingagelesscoaching.com">support@stayingagelesscoaching.com</a></p>
+    <p class="disc">Esosa and the women featured on this website have achieved results that are not typical and are not guaranteed. Esosa is a Certified Nutrition Specialist and a Board Certified Coach. She is not your physician and no coaching relationship creates one. Nothing on this website is medical advice, diagnosis, or treatment, and nothing here replaces care from your own physician or licensed healthcare provider. Always speak with your doctor before you change your diet, your supplements, or your medication. Specific stories and experiences are shared for informational purposes only.</p>
+    <p>&copy; 2026 Staying Ageless Coaching. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
